@@ -10,3 +10,13 @@ This page lists all available loadouts, their current state, what is in them, an
 - **Fictional**
   - Royal Army Corps of Sahrani
 - **Irregular Forces**
+
+***
+## NATO
+  - **Germany**
+     - Kommando Spezialkräfte `1997`
+     - Kommando Spezialkräfte `ca.2011`
+  - **USA**
+  - **Great Britain**
+
+
