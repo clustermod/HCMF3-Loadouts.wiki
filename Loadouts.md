@@ -20,15 +20,13 @@ This page lists all available loadouts, their current state, what is in them, an
   - **Great Britain**
 
 ***
+
 ### Germany
-#### Kommando Spezialkräfte `1997`
-**Rifleman**
-```
-primary firearm   = 
-secondary firearm =
-launcher          =
-                   
-```
+#### Kommando Spezialkräfte '1997'
+#### Kommando Spezialkräfte 'ca 2011'
+
+
+***
 
 ### USA
 #### spaceholder
