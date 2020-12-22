@@ -1,18 +1,19 @@
 # Loadouts
 This page lists all available loadouts, their current state, what is in them, and the sources used to make them.
 
+**!ALL LOADOUTS LISTED HERE ARE EITHER WIP OR NOT EXISTING YET!**
+
 [Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary)
 
 ## Contents
 - **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
   - [Germany](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
   - [USA](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
-- **Middle East**
-  - Iraq
-- **Fictional**
-  - Royal Army Corps of Sahrani
-- **Irregular Forces**
-
+- **[Middle East]()**
+  - [Iraq]()
+- **[Irregular Forces]()**
+- **[Fictional]()**
+  - [Royal Army Corps of Sahrani]()
 ***
 
 ## NATO
@@ -44,13 +45,22 @@ Roles covered = [RFL,
  
 #### Kommando Spezialkräfte `2009-2012` [CC modlist compatable]
 
+
 ***
+
 
 ### USA
-#### spaceholder
+#### MARSOC
+Available in both Woodland and Desert configs.
 
 
+***
 
+
+## Middle East
+- **Iraq**
+  - Special Forces ´2014-present´
+- **Syria**
 
 
 
@@ -61,6 +71,8 @@ Roles covered = [RFL,
 
 
 ***
+
+
 ## Glossary
 |     |                                |
 |-----|--------------------------------|
