@@ -1,0 +1,14 @@
+
+- **Loadouts**
+  - **Germany**
+    - Fallschirmjäger         `[ca. 2010]`
+    - Kommando Spezialkräfte  `[1997]`
+    - Kommando Spezialkräfte  `[2010-2015]`
+  - **USA**
+    - placeholder 
+    - placeholder
+  - **Iraq**
+    - Special Operations Forces `[2010-present]`
+  - **Royal Army Corps of Sahrani**
+    - Special Operations Forces 
+    - 
