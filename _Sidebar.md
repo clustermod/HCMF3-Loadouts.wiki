@@ -1,4 +1,5 @@
-
+# Contents
+## Loadouts
 - **NATO**
   - Germany
   - USA
