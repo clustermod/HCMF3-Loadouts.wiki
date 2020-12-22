@@ -2,7 +2,7 @@
 This page lists all available loadouts, their current state, what is in them, and the sources used to make them.
 
 ## Contents
-- **NATO**
+- **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
   - Germany
   - USA
 - **Middle East**
