@@ -12,7 +12,7 @@ This page lists all available loadouts, their current state, what is in them, an
 - **Irregular Forces**
 
 ***
-## NATO
+# NATO
   - **Germany**
      - Kommando Spezialkräfte `1997`
      - Kommando Spezialkräfte `ca.2011`
