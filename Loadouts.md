@@ -1,7 +1,7 @@
 # Loadouts
 This page lists all available loadouts, their current state, what is in them, and the sources used to make them.
 
-[Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary-1)
+[Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary)
 
 ## Contents
 - **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
