@@ -1,4 +1,4 @@
-## Contents
+## Content
 ### Loadouts
 - **NATO**
   - Germany
