@@ -28,7 +28,8 @@ Roles covered:
 
 
 #### Kommando Spezialkräfte `2009-2012` [GM]
-Global Mobilization DLC is needed for this loadout. 
+Global Mobilization DLC is needed for this loadout.  
+                                                                           
 Roles covered = [RFL,
 
 
