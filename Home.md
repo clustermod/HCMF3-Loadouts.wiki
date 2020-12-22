@@ -1,1 +1,1 @@
-Welcome to the EMF_Kits wiki!
+Welcome to the wiki for **PvH's EMF Kits**.
