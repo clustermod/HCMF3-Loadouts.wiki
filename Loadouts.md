@@ -23,8 +23,18 @@ This page lists all available loadouts, their current state, what is in them, an
 
 ### Germany
 #### Kommando Spezialkräfte `1997`
-#### Kommando Spezialkräfte `ca 2011`
+Roles covered:
+- Rifleman
 
+
+#### Kommando Spezialkräfte `2009-2012` [GM]
+Global Mobilization DLC is needed for this loadout. 
+Roles covered = [RFL,
+
+
+
+ 
+#### Kommando Spezialkräfte `2009-2012` [CC modlist compatable]
 
 ***
 
