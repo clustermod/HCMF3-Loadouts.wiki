@@ -1,26 +1,7 @@
 # Loadouts
 This page lists all available loadouts, their current state, what is in them, and the sources used to make them.
 
-[Acronyms and abbreviations]()
-## Glossary
-|     |                                |
-|-----|--------------------------------|
-|ZEUS | Zeus                           |
-|RFL  | Rifleman                       |
-|SL   | Squadlead                      |
-|MED  | Medic                          |
-|AR   | SAW/LMG                        |
-|MMG  | Medium Machine Gunner          |
-|GRD  | Grenadier                      |
-|LAT  | light Anti-Tank                |
-|MAT  | Medium Anti-Tank               |
-|HAT  | Heavy Anti-Tank                |
-|ENG  | Engineer                       |
-|JTAC | Joint Terminal Attack Controler|
-|HVT  | High-Value Target              |
-|VIP  | Very Important Person          |
-
-
+[Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary-1)
 
 ## Contents
 - **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
