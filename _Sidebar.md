@@ -1,14 +1,9 @@
 
-- **Loadouts**
-  - **Germany**
-    - Fallschirmjäger         
-    - Kommando Spezialkräfte  
-    - Kommando Spezialkräfte 
-  - **USA**
-    - placeholder 
-    - placeholder
-  - **Iraq**
-    - Special Operations Forces 
-  - **Royal Army Corps of Sahrani**
-    - Special Operations Forces 
-    - 
+- **NATO**
+  - Germany
+  - USA
+- **Middle East**
+  - Iraq
+- **Fictional**
+  - Royal Army Corps of Sahrani
+- **Irregular Forces**
