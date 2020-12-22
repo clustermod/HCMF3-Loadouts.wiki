@@ -1,0 +1,12 @@
+# Loadouts
+This page lists all available loadouts, their current state, what is in them, and the sources used to make them.
+
+## Contents
+- **NATO**
+  - Germany
+  - USA
+- **Middle East**
+  - Iraq
+- **Fictional**
+  - Royal Army Corps of Sahrani
+- **Irregular Forces**
