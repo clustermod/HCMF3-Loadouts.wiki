@@ -6,7 +6,7 @@ This page lists all available loadouts, their current state, what is in them, an
 ## Contents
 - **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
   - [Germany](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
-  - USA
+  - [USA](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
 - **Middle East**
   - Iraq
 - **Fictional**
@@ -16,11 +16,14 @@ This page lists all available loadouts, their current state, what is in them, an
 ***
 
 ## NATO
-  - **Germany**
+  - **[Germany](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)**
      - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
-     - Kommando Spezialkräfte `ca.2011`
-  - **USA**
+     - [Kommando Spezialkräfte `2009-2012` [GM Version]](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-2009-2012-gm)
+     - [Kommando Spezialkräfte `2009-2012`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-2009-2012-cc-modlist-compatable)
+  - **[USA](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)**
+     - placeholder
   - **Great Britain**
+  - **Norway**
 
 ***
 
@@ -31,7 +34,8 @@ Roles covered:
 
 
 #### Kommando Spezialkräfte `2009-2012` [GM]
-Global Mobilization DLC is needed for this loadout.  
+Global Mobilization DLC is needed for this loadout. Without important items will
+be missing and error messages will appear.   
                                                                            
 Roles covered = [RFL,
 
