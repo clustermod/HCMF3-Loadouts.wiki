@@ -16,11 +16,12 @@ This page lists all available loadouts, their current state and what is in them
 ***
 
 ## NATO
-  - **Germany**
+  - [**Germany**]()
      - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
-     - Kommando Spezialkräfte `ca.2011`
-  - **USA**
-  - **Great Britain**
+     - [Kommando Spezialkräfte `ca.2011`]()
+  - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
+     - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc)
+  - [**Great Britain**]()
 
 ***
 
@@ -35,10 +36,13 @@ Roles covered = [ZEUS,
 
 
 #### WIP___Kommando Spezialkräfte `2009-2012` [CC modlist compatable]
-Roles covered = 
+Roles covered = [ZEUS,
 ***
 
 ### USA
+#### MARSOC `ca. 2020`
+Original kit from AutisticBallistic with changed items and more roles.                                                                            
+Roles covered = [ZEUS, RFL, SL, MED, AR, , , LAT, MAT, HAT, ENG, JTAC, MRK, BRC]
 #### spaceholder
 
 
@@ -58,11 +62,12 @@ PMC 1 is a non-regular armed force that has western uniforms, which are often co
 
 ***
 ## Glossary
+Note that SL and TL kits are often very similar to each other to I did not add a separate acronym for it. 
 |     |                                |
 |-----|--------------------------------|
 |ZEUS | Zeus                           |
 |RFL  | Rifleman                       |
-|SL   | Squadlead                      |
+|SL   | Squadlead/TL                   |
 |MED  | Medic                          |
 |AR   | SAW/LMG                        |
 |MMG  | Medium Machine Gunner          |
@@ -73,6 +78,9 @@ PMC 1 is a non-regular armed force that has western uniforms, which are often co
 |ENG  | Engineer                       |
 |JTAC | Joint Terminal Attack Controler|
 |MRK  | Marksmen                       |
+|BRC  | Breacher                       |
 |HVT  | High-Value Target              |
 |VIP  | Very Important Person          |
-|
+
+
+
