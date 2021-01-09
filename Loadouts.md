@@ -20,7 +20,7 @@ This page lists all available loadouts, their current state and what is in them
      - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
      - [Kommando Spezialkräfte `ca.2011`]()
   - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
-     - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc)
+     - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
   - [**Great Britain**]()
 
 ***
