@@ -3,6 +3,6 @@
 Made by **Per von Harke**                                                
 
 with help from:                                                                          
-**Eric**                                                                                   
-**AutisticBallistic**                                                                                         
-**Galil-Chan**                                                                         
+- **Eric**                                                                                   
+- **AutisticBallistic**                                                                                         
+- **Galil-Chan**                                                                         
