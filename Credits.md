@@ -4,4 +4,5 @@ Made by **Per von Harke**
 
 with help from:                                                                          
 **Eric**                                                                                   
-**AutisticBallistic**                                                                           
+**AutisticBallistic**
+**Galil-Chan**                                                                         
