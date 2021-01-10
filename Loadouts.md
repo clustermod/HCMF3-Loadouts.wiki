@@ -1,5 +1,6 @@
 # Loadouts
-This page lists all available loadouts, their current state and what is in them
+This page lists all available loadouts, their current state and what is in them.
+Please note that this Wiki is WIP. You might also see some kits that are not yet in the current version. 
 
 [Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary)
 
@@ -11,6 +12,8 @@ This page lists all available loadouts, their current state and what is in them
   - Iraq
 - **Fictional**
   - Royal Army Corps of Sahrani
+- **Poland**
+  - Wojska Specjalne (SOF) 
 - **Irregular Forces**
   - [PMC 1]()
 ***
