@@ -111,6 +111,7 @@ Note that SL and TL kits are often very similar to each other to I did not add a
 |BRC  | Breacher                       |
 |HVT  | High-Value Target              |
 |VIP  | Very Important Person          |
-
+|RWPLT| Rotary Wing Pilot              |
+|FWPLT| Fixed Wing  Pilot              |
 
 
