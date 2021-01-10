@@ -5,18 +5,20 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 [Acronyms and abbreviations](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#glossary)
 
 ## Contents
-- **[NATO](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#nato)**
-  - [Germany](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
-  - [USA](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
-- **Middle East**
-  - Iraq
-- **Fictional**
-  - Royal Army Corps of Sahrani
-- **Poland**
-  - Wojska Specjalne (SOF) 
-- **Irregular Forces**
+- [**Germany**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
+- [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
+- [**Russia**]()
+- [**Iraq**]()
+- [**Poland**]()
+  - [Wojska Specjalne (SOF)]() 
+- [**Irregular Forces**]()
   - [PMC 1]()
+- [**Fictional**]()
+  - [Royal Army Corps of Sahrani]()
+
+
 ***
+
 
 ## NATO
   - [**Germany**]()
@@ -26,7 +28,9 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
      - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
   - [**Great Britain**]()
 
+
 ***
+
 
 ### Germany
 #### Kommando Spezialkräfte `1997`
@@ -40,7 +44,10 @@ Roles covered = [ZEUS,
 
 #### WIP___Kommando Spezialkräfte `2009-2012` [CC modlist compatable]
 Roles covered = [ZEUS,
+
+
 ***
+
 
 ### USA
 #### MARSOC `ca. 2020`
@@ -50,6 +57,26 @@ Roles covered = [ZEUS, RFL, SL, MED, AR, , , LAT, MAT, HAT, ENG, JTAC, MRK, BRC]
 
 
 ***
+
+
+### Russia
+
+
+***
+
+
+### Iraq
+
+
+***
+
+
+### Poland
+
+
+***
+
+
 ### Irregular Forces
 #### PMC 1
 PMC 1 is a non-regular armed force that has western uniforms, which are often combined out of different camos and solid colours, and also uses 
