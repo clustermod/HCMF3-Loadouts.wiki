@@ -15,15 +15,17 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
   - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
 - [**Iraq**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#iraq)
 - [**Poland**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#poland)
-  - [Wojska Specjalne (SOF) `2017 - 2020`]() 
-- [**Irregular Forces**]()
-  - [PMC 1]()
-- [**Fictional**]()
+  - [Wojska Specjalne (SOF) `2017 - 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#wojska-specjalne-sof-2017---2020) 
+- [**Irregular Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#irregular-forces)
+  - [PMC 1](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#pmc-1)
+- [**Fictional Forces**]()
   - [Royal Army Corps of Sahrani]()
 
 
+
 ***
 ***
+
 
 
 ### **Germany**
@@ -42,7 +44,9 @@ Roles covered = [ ZEUS,
 Roles covered = [ ZEUS,
 
 
+
 ***
+
 
 
 ### **USA**
@@ -53,7 +57,9 @@ Original kit from AutisticBallistic with changed items and more roles.
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 
 
+
 ***
+
 
 
 ### **Russia**
@@ -76,6 +82,7 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 #### Wojska Specjalne (SOF) `2017 - 2020`
 
+
 ***
 
 
@@ -85,14 +92,21 @@ PMC 1 is a non-regular armed force that has western uniforms, which are often co
 
 
 
+***
 
 
 
+### Fictional Forces
 
+
+#### Royal Army Crops of Sahrani
 
 
 
 ***
+
+
+
 ## Glossary
 Note that SL and TL kits are often very similar to each other to I did not add a separate acronym for it.                                             
 And if a second TL, PL or SL kit is needed. Making your own isn't hard 👍🏻 
