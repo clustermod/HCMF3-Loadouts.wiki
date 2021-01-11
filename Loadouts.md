@@ -17,7 +17,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 - [**Poland**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#poland)
   - [Wojska Specjalne (SOF) `2017 - 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#wojska-specjalne-sof-2017---2020) 
 - [**Irregular Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#irregular-forces)
-  - [PMC 1 `2010+`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#pmc-1)
+  - [PMC 1 `2010 + `](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#pmc-1)
 - [**Fictional Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#fictional-forces)
   - [Royal Army Corps of Sahrani](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#royal-army-crops-of-sahrani)
 
@@ -87,7 +87,7 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 
 ### **Irregular Forces**
-#### PMC 1
+#### PMC 1 `2010 + `
 PMC 1 is a non-regular armed force that has western uniforms, which are often combined out of different camos and solid colours, and also uses 
 
 
