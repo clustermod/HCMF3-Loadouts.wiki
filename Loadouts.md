@@ -11,11 +11,11 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
   - [Kommando Spezialkräfte `2009-2012` CC mods version]()
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
-- [**Russia**]()
-  - [RUS Army, 3 different camo versions `ca. 2020`]()
-- [**Iraq**]()
-- [**Poland**]()
-  - [Wojska Specjalne (SOF)]() 
+- [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
+  - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
+- [**Iraq**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#iraq)
+- [**Poland**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#poland)
+  - [Wojska Specjalne (SOF) `2017 - 2020`]() 
 - [**Irregular Forces**]()
   - [PMC 1]()
 - [**Fictional**]()
@@ -26,7 +26,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 ***
 
 
-### Germany
+### **Germany**
 
 
 #### Kommando Spezialkräfte `1997`
@@ -45,7 +45,7 @@ Roles covered = [ ZEUS,
 ***
 
 
-### USA
+### **USA**
 
 
 #### MARSOC `ca. 2020`
@@ -56,7 +56,7 @@ Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 ***
 
 
-### Russia
+### **Russia**
 
 
 #### RUS Army `ca. 2020`
@@ -65,19 +65,21 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 ***
 
 
-### Iraq
+### **Iraq**
 
 
 ***
 
 
-### Poland
+### **Poland**
 
+
+#### Wojska Specjalne (SOF) `2017 - 2020`
 
 ***
 
 
-### Irregular Forces
+### **Irregular Forces**
 #### PMC 1
 PMC 1 is a non-regular armed force that has western uniforms, which are often combined out of different camos and solid colours, and also uses 
 
