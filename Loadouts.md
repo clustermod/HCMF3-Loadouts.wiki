@@ -14,6 +14,9 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
   - [DELTA FORCE `2009`]()
 - [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
   - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
+    - [RUS Army EMR](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
+    - [RUS Army Desert Pink](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
+    - [RUS Army Winter](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
 - [**Iraq**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#iraq)
 - [**Poland**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#poland)
   - [Wojska Specjalne (SOF) `2017 - 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#wojska-specjalne-sof-2017---2020) 
@@ -69,7 +72,7 @@ Roles covered = [
 
 
 #### RUS Army `ca. 2020`
-available in 3 different camos: EMR, Winter and Pink_Desert.                                                                                       
+available in EMR, Winter and Desert Pink                                                                                      
 Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 ***
 
