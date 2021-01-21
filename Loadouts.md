@@ -11,7 +11,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
   - [Kommando Spezialkräfte `2009-2012` CC mods version]()
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
-  - [DELTA FORCE `2009`]()
+  - [DELTA FORCE `2009`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#delta-force-2009)
 - [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
   - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
     - [RUS Army EMR](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
