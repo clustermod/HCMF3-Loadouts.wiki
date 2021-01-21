@@ -61,7 +61,7 @@ Original kit from AutisticBallistic with changed items and more roles.
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 
 #### DELTA FORCE `2009`
-Kit made with advice from Eric, AutisticBalistic and Galil.
+Kit made with advice from Eric, AutisticBalistic and Galil.                                                                
 Roles covered = [
 
 ***
