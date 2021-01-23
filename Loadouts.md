@@ -68,13 +68,13 @@ Roles covered = [
 #### RUS Army `ca. 2020`
 available in EMR, Winter and Desert Pink                                                                                      
 Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
-***
 
-
-### **Iraq**
 
 
 ***
+
+***
+
 
 
 ### **Poland**
@@ -84,7 +84,10 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 Modern Loadouts sourced from Polish Promo vids. And yes, they really do look so American.                                                                   
 Roles covered = [ RFL, SL, MED, LMG, ENG ]
 
+
+
 ***
+
 
 
 ### **Irregular Forces**
@@ -94,14 +97,11 @@ It also has special HVT /VIP loadouts available with different protection levels
 Roles covered = [ RFL, SL, MED, LMG, LAT, ENG, HVT, VIP ] 
 
 
+
 ***
 
 
 
-### Fictional Forces
-
-
-#### Royal Army Crops of Sahrani
 
 
 
