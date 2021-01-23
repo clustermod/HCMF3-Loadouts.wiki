@@ -7,7 +7,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 ## Contents
 - [**Germany**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
   - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
-  - [Kommando Spezialkräfte `2011-2013`]()
+  - [Kommando Spezialkräfte `2011-2013`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-20011-2013)
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
   - [DELTA FORCE `2009`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#delta-force-2009)
