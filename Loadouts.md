@@ -35,11 +35,11 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 
 
 #### Kommando Spezialkräfte `1997`
-Roles covered = [ RFL ]
+Roles covered = [ RFL, SL, BRC, MED ]
 
 
 #### Kommando Spezialkräfte `20011-2013`
-Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, MRK, RWP, FWP, EOD]
+Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, MRK, RWP, FWP, EOD ]
 
 
 
