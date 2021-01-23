@@ -88,8 +88,9 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 ### **Irregular Forces**
 #### PMC 1 `2010 + `
-PMC 1 is a non-regular armed force that has western uniforms, which are often combined out of different camos and solid colours, and also uses 
-
+PMC 1 is a non-regular armed force that has western uniforms, which are often combined out of different camos and solid colours, and also uses.           
+It also has special HVT /VIP loadouts available with different protection levels.                                                                             
+Roles covered = [ RFL, SL, MED, LMG, LAT, ENG, HVT, VIP ] 
 
 
 ***
