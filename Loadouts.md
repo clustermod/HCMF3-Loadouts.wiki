@@ -81,7 +81,8 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 
 #### Wojska Specjalne (SOF) `2017 - 2020`
-
+Modern Loadouts sourced from Polish Promo vids. And yes, they really do look so American.                                                                   
+Roles covered = [ RFL, SL, MED, LMG, ENG ]
 
 ***
 
