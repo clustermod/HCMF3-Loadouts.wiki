@@ -24,20 +24,18 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
   - [PMC 1 `ca. 2020`]()
 - [**Fictional Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#fictional-forces)
   - [Royal Army Corps of Sahrani](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#royal-army-crops-of-sahrani)
+  - [TDP SOF `ca. 2000+`]()
 
 
 
-***
 ***
 
 
 
 ### **Germany**
 
-
 #### Kommando Spezialkräfte `1997`
 Roles covered = [ RFL, SL, BRC, MED ]
-
 
 #### Kommando Spezialkräfte `20011-2013`
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, MRK, RWP, FWP, EOD ]
@@ -50,7 +48,6 @@ Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, M
 
 ### **USA**
 
-
 #### MARSOC `ca. 2020`
 Original kit from AutisticBallistic with changed items and more roles.                                                                            
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
@@ -58,6 +55,8 @@ Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 #### DELTA FORCE `2009`
 Kit made with advice from Eric, AutisticBalistic and Galil.                                                                
 Roles covered = [
+
+
 
 ***
 
@@ -74,12 +73,9 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 ***
 
-***
-
 
 
 ### **Poland**
-
 
 #### Wojska Specjalne (SOF) `2017 - 2020`
 Modern Loadouts sourced from Polish Promo vids. And yes, they really do look so American.                                                                   
@@ -109,6 +105,13 @@ Roles covered = [ space holder ]
 
 
 
+### Fictional Forces
+
+#### Placeholder
+
+#### TDP SOF 
+The Tanoa Drug Police SOF unit is specialized in jungle warfare and wears only olive camo.
+Roles covered = [ZEUS, RFL, SL, MED, LMG, MMG, LAT, ENG, JTAC, RWP, FWP ]
 
 
 
