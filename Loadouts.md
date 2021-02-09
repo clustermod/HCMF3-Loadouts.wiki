@@ -110,7 +110,7 @@ Roles covered = [ space holder ]
 #### Placeholder `placeholder`
 
 #### TDP SOF `ca. 2000+` 
-The Tanoa Drug Police SOF unit is specialized in jungle warfare and wears only olive camo.
+The Tanoa Drug Police SOF unit is specialized in jungle warfare and wears only olive camo.                                                     
 Roles covered = [ZEUS, RFL, SL, MED, LMG, MMG, LAT, ENG, JTAC, RWP, FWP ]
 
 
