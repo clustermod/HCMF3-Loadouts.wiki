@@ -8,6 +8,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 - [**Germany**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
   - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
   - [Kommando Spezialkräfte `2011-2013`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-20011-2013)
+  - [PSA Bundespolizei `ca2015`]()
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
   - [DELTA FORCE `2009`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#delta-force-2009)
@@ -40,7 +41,9 @@ Roles covered = [ RFL, SL, BRC, MED ]
 #### Kommando Spezialkräfte `20011-2013`
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, MRK, RWP, FWP, EOD ]
 
-
+#### PSA Bundespolizei `ca2015`
+**P**olizeiliche**S**chutzaufgaben **A**usland der Bundespolizei / Police Protection Tasks Abroad of the Federal Police                                
+Roles covered = [ ZEUS, RFL, SL, MED ]
 
 ***
 
