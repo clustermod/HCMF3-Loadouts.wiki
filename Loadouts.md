@@ -13,7 +13,6 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
     - [PSA BPO RANGERGREEN](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#psa-bundespolizei-ca2015)
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
-  - [DELTA FORCE `2009`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#delta-force-2009)
 - [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
   - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
     - [RUS Army EMR](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
@@ -57,10 +56,6 @@ Roles covered = [ ZEUS, RFL, SL, MED, VIP ]
 #### MARSOC `ca. 2020`
 Original kit from AutisticBallistic with changed items and more roles.                                                                            
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
-
-#### DELTA FORCE `2009`
-Kit made with advice from Eric, AutisticBalistic and Galil.                                                                
-Roles covered = [ ]
 
 
 
