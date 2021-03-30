@@ -144,5 +144,6 @@ And if a second TL, PL or SL kit is needed. Making your own isn't hard 👍🏻
 |RWP  | Rotary Wing Pilot               |
 |FWP  | Fixed Wing  Pilot               |
 |EOD  | Explosive Ordnance Disposal Man |
+|ESP  | Explosive Specialist            |
 
 
