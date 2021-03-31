@@ -8,11 +8,14 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 - [**Germany**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#germany)
   - [Kommando Spezialkräfte `1997`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-1997)
   - [Kommando Spezialkräfte `2011-2013`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#kommando-spezialkr%C3%A4fte-20011-2013)
+  - [Kommando Spezialkräfte `2020`]()
   - [PSA Bundespolizei `ca2015`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#psa-bundespolizei-ca2015)
     - [PSA BPO SOLIDURBAN](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#psa-bundespolizei-ca2015)
     - [PSA BPO RANGERGREEN](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#psa-bundespolizei-ca2015)
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
+- [**Great Britain**]()
+  - [Royal Marines `2007`]()
 - [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
   - [RUS Army, 3 different camo versions `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
     - [RUS Army EMR](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
@@ -42,6 +45,9 @@ Roles covered = [ RFL, SL, BRC, MED ]
 #### Kommando Spezialkräfte `20011-2013`
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, HAT, ENG, JTAC, MRK, RWP, FWP, EOD ]
 
+#### Kommando Spezialkräfte `2020`
+Roles covered = [ZEUS, RFL, SL, MED, MMG, GRD, MAT, ENG, JTAC, MRK, EOD, ESP ]
+
 #### PSA Bundespolizei `ca2015`
 **P**olizeiliche **S**chutzaufgaben **A**usland der Bundespolizei / Police Protection Tasks Abroad of the Federal Police                     
 Available in 2 uniform configs. SOLIDURBAN gives everyone pretty much civilian clothing from CUP. RANGERGREEN gives everyone Green uniforms.                              
@@ -57,6 +63,16 @@ Roles covered = [ ZEUS, RFL, SL, MED, VIP ]
 Original kit from AutisticBallistic with changed items and more roles.                                                                            
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 
+
+
+***
+
+
+
+### **Great Britain**
+
+#### Royal Marines `2007`
+Roles covered = [ ZEUS, RFL, SL, MED, LMG, MMG, GRD, LAT, MAT, ENG, JTAC, EOD ]
 
 
 ***
