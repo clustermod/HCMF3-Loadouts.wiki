@@ -37,7 +37,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
 - [**Fictional Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#fictional-forces)
   - [Royal Army Corps of Sahrani](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#royal-army-crops-of-sahrani)
   - [TDP SOF `ca. 2000+`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#tdp-sof-ca-2000)
-  - [BLACK DIVISION]()
+  - [Black Division `2020`]()
 
 
 
@@ -71,6 +71,8 @@ Roles covered = [ ZEUS, RFL, SL, MED, VIP ]
 Original kit from AutisticBallistic with changed items and more roles.                                                                            
 Roles covered = [ ZEUS, RFL, SL, MED, LMG, LAT, MAT, HAT, ENG, JTAC, MRK, BRC ]
 
+#### DELTA FORCE `2004`
+Roles covered = [ RFL, SL, MED, LMG, MMG, GRD, JTAC, LAT, MAT, HAT, EOD, ENG ]
 
 
 ***
@@ -100,6 +102,16 @@ Roles covered = [ RFL, SL, MED, LMG, MMG, LAT, MAT, ENG, RWP, FWP, EOD ]
 
 
 
+### **IRAQ**
+
+### ISOF `2016`
+Roles covered = [RFL, BRC, SL, MED, LMG, GRD, HAT ]   
+
+
+
+***
+
+
 ### **Poland**
 
 #### Wojska Specjalne (SOF) `2017 - 2020`
@@ -110,6 +122,16 @@ Roles covered = [ RFL, SL, MED, LMG, ENG ]
 
 ***
 
+
+
+### **Austria**
+
+### Jagdkommando (SOF) `2010s`
+Roles covered = [ RFL, SL, MED, LAT, ENG, JTAC, BRC, EOD ]
+
+
+
+***
 
 
 ### **Irregular Forces**
@@ -132,12 +154,13 @@ Roles covered = [ space holder ]
 
 ### Fictional Forces
 
-#### Placeholder `placeholder`
-
 #### TDP SOF `ca. 2000+` 
 The Tanoa Drug Police SOF unit is specialized in jungle warfare and wears only olive camo.                                                     
 Roles covered = [ZEUS, RFL, SL, MED, LMG, MMG, LAT, ENG, JTAC, RWP, FWP ]
 
+#### Black Division `2020`
+Imitating the Black Division seen in episode 5 of the Escape from Tarkov video series. 
+Roles covered = [RFL, SL, MED ]
 
 
 ***
