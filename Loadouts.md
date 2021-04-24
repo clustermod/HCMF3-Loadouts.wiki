@@ -17,6 +17,7 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
     - [PSA BPO RANGERGREEN](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#psa-bundespolizei-ca2015)
 - [**USA**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#usa)
   - [MARSOC `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#marsoc-ca-2020)
+  - [DELTA FORCE `2004`]()
 - [**Great Britain**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#great-britain)
   - [Royal Marines `2007`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#royal-marines-2007)
 - [**Russia**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#russia)
@@ -25,14 +26,18 @@ Please note that this Wiki is WIP. You might also see some kits that are not yet
     - [RUS Army Desert Pink](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
     - [RUS Army Winter](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#rus-army-ca-2020)
 - [**Iraq**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#iraq)
+  - [ISOF `2016`]()
 - [**Poland**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#poland)
-  - [Wojska Specjalne (SOF) `2017 - 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#wojska-specjalne-sof-2017---2020) 
+  - [Wojska Specjalne (SOF) `2017 - 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#wojska-specjalne-sof-2017---2020)
+- [**Austria**]()
+  - [Jagdkommando (SOF) `2010s`]()
 - [**Irregular Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#irregular-forces)
   - [PMC 1 `2010 + `](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#pmc-1)
   - [PMC 2 `ca. 2020`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#pmc-2-ca-2020)
 - [**Fictional Forces**](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#fictional-forces)
   - [Royal Army Corps of Sahrani](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#royal-army-crops-of-sahrani)
   - [TDP SOF `ca. 2000+`](https://github.com/PervonHarke/PvHs-EMF-Loadouts/wiki/Loadouts#tdp-sof-ca-2000)
+  - [BLACK DIVISION]()
 
 
 
