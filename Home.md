@@ -29,4 +29,5 @@ All loadouts in this Github repository and all of my [CC-Compositions](https://s
 | UAV/Drone Operator     | UAV    |
 | Fixed Wing Pilot       | FPLT   |
 | Rotary Wing Pilot      | RPLT   |
-| Engineer               | ENG   |
+| Engineer               | ENG    |
+| Crewman                | CRW    |
