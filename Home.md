@@ -1,9 +1,3 @@
-## PvH's EMF Loadouts
-Welcome to the wiki for **PvH's EMF Loadouts**.                                                                
-All loadouts were created while making missions for Cluster Community.
-An Arma 3 casual MILSIM group. If you want to join please visit our [Discord](https://discord.gg/JggdMFz). 
-
-***
 ## Credits
 Made by **Per von Harke**                                                
 with help from:                                                                          
@@ -11,7 +5,7 @@ with help from:
 - **AutisticBallistic**                                                                                         
 - **Galil-Chan**     
 ***
-### Standards
+## Standards
 The standard for naming the EMF Loadout files: `<3DIGIT-ISO-COUNTRY-CODE>_<TimePeriod>_<Type/Unit>_<CamoType>`
   
 The following chart has the variables I use to have a standard people can follow if they want to contribute to this collection of loadouts for EMF.    
