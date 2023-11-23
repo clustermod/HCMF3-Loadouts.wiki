@@ -1,10 +1,3 @@
-## Credits
-Made by **Per von Harke**                                                
-with help from:                                                                          
-- **Eric**                                                                                   
-- **AutisticBallistic**                                                                                         
-- **Galil-Chan**     
-***
 ## Standards
 The standard for naming the EMF Loadout files: `<3DIGIT-ISO-COUNTRY-CODE>_<TimePeriod>_<Type/Unit>_<CamoType>`
   
