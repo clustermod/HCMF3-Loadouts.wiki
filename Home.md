@@ -1,4 +1,4 @@
-## Standartization
+## Standardization
 The following format is to be followed when naming any file in this repository:
 `[countrycode]_[era]_[unit]_[camouflage]_[additionalInfo].sqf`
 - The entire name should be in lower case for case sensitive searches. For compatability with Arma instances running on Linux.
@@ -20,7 +20,7 @@ The `era` would denote a time period for the loadout. It should be one of the fo
 ### unit
 `Unit` is an optional parameter, the only requirements are that it is in lowercase. This keyword can be omitted if deemed unnecessary for describing the loadout or if it's not applicable.
 
-### Camouflage
+### camouflage
 is a mandatory parameter that describes the most prevalent camouflage of the loadout. The standardized codes are:
 - **mixed:** used if there is no major camo pattern in every kit in the loadout file.
 - **civ:** used if the loadout only has civilian clothing in it with minor appearances of camouflaged items.
@@ -30,10 +30,34 @@ Other camouflages are to be written in length (ie.: Flecktarn, Multicam). If the
 ### additionalinfo
 `Additional Info` is an optional parameter, the only requirements are that it is in lowercase. This keyword can be omitted if deemed unnecessary for describing the loadout or if it's not applicable.
 
-***
-### role variables
-These are the standard role variables that should be used when contributing to this repository. This is not a standard for CMF3, only for this repository. 
-| **Role**                   |**Variable**|
+## File Structure
+This structure is to be followed by any pull request submitted to this repository. Any pull request not following this standard will not be merged.
+```
+loadouts
+├── [Country] (e.g. germany)
+│   ├── loadout (contains all player loadouts)
+│   │   ├── [Kosher Arsenal Loadout] (template file)
+│   │   └── README.md (overview of loadouts, and relevant garage, logistics or ai templates)
+│   ├── garage
+│   │   ├── [Kosher Garage Loadout] (template file)
+│   │   └── README.md (overview of loadouts, and relevant garage, logistics or ai templates)
+│   ├── logistics
+│   │   ├── [Logistics Template] (template file)
+│   │   └── README.md (overview of loadouts, and relevant garage, logistics or ai templates)
+│   └── ai
+│       ├── [Kosher AI Loadout] (template file)
+│       └── README.md (overview of loadouts, and relevant garage, logistics or ai templates)
+└── README.md (for documentation of this directory)
+```
+
+The README in the `loadouts` directory is mainly for creating a route selection for users. So they can navigate through the repository using links in the readme files. Additionally this can be used for documentation of the directory structure or file structure.
+
+The README inside the `sub-directories` of the `Country` directories serve to list each of the files, information about the files, relevant or associated templates (garage, logistics or AI) and a direct download link of the files. This works into the navigation system described above making it easier for the standard user to more easily find what they are searching for.
+
+## Role Variables
+These are the standard role variables that should be used when contributing to this repository. This is not a standard for CMF3, only for this repository.
+ 
+| **Role**               |**Variable**|
 |------------------------|--------|
 | Rifleman               | RFL    |
 | Squad Leader           | SL     |
