@@ -54,6 +54,46 @@ The README in the `loadouts` directory is mainly for creating a route selection 
 
 The README inside the `sub-directories` of the `Country` directories serve to list each of the files, information about the files, relevant or associated templates (garage, logistics or AI) and a direct download link of the files. This works into the navigation system described above making it easier for the standard user to more easily find what they are searching for.
 
+### Standard README Structure
+```markdown
+--- 
+<!--Divider-->
+## YEAR NAME
+**file:** `<!--REPLACE WITH FILENAME-->.sqf`
+
+**Modpack Version:** `<!--REPLACE WITH MODPACKVERSION-->`
+
+**Template Version:** `1.3`
+
+**Roles:** 
+- `RFL` Rifleman
+- `SL` Squadleader
+- `FTL` Fireteam Leader
+- `MED` Medic
+- `AR` Autorifleman
+- `LAT` Anti-Tank, Light
+- `GRD` Grenadier
+
+**Description:**
+<!--Description-->
+
+**Contry:** <!--REPLACE WITH COUNTRYNAME-->
+
+**Year**: <!--REPLACE WITH YEAR-->
+
+**Associated Files:**
+<!--List files here or write "None"-->
+
+<!--Change filename in link in `href`below!-->
+<a href="https://github.com/clustermod/HCMF3-Loadouts/blob/master/loadouts//norway/loadouts/CHANGEFILENAME.sqf">
+  <img alt="Static Badge" src="https://img.shields.io/badge/File-Download_(CTRL_%2B_S)-orange?style=flat-square">
+</a>
+
+```
+
+### Example
+
+
 ## Role Variables
 These are the standard role variables that should be used when contributing to this repository. This is not a standard for CMF3, only for this repository.
  
@@ -80,6 +120,7 @@ These are the standard role variables that should be used when contributing to t
 | Rotary Wing Pilot      | RPLT   |
 
 ***
+
 ### Defining ACE roles inside loadouts
 ACE roles and their different skill levels can be set for individual roles inside the loadout files.
 ```sqf
