@@ -84,8 +84,8 @@ The README inside the `sub-directories` of the `Country` directories serve to li
 **Associated Files:**
 <!--List files here or write "None"-->
 
-<!--Change filename in link in `href`below!-->
-<a href="https://github.com/clustermod/HCMF3-Loadouts/blob/master/loadouts//norway/loadouts/CHANGEFILENAME.sqf">
+<!--Change FILENAME and COUNTRYNAME in link in `href` below!-->
+<a href="https://github.com/clustermod/HCMF3-Loadouts/blob/master/loadouts/CHANGECOUNTRYNAME/loadouts/CHANGEFILENAME.sqf">
   <img alt="Static Badge" src="https://img.shields.io/badge/File-Download_(CTRL_%2B_S)-orange?style=flat-square">
 </a>
 
