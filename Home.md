@@ -91,12 +91,9 @@ The README inside the `sub-directories` of the `Country` directories serve to li
 
 ```
 
-### Example
-
-
 ## Role Variables
 These are the standard role variables that should be used when contributing to this repository. This is not a standard for CMF3, only for this repository.
- 
+
 | **Role**               |**Variable**|
 |------------------------|--------|
 | Rifleman               | RFL    |
