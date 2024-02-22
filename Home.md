@@ -30,6 +30,60 @@ Other camouflages are to be written in length (ie.: Flecktarn, Multicam). If the
 ### additionalinfo
 `Additional Info` is an optional parameter, the only requirements are that it is in lowercase. This keyword can be omitted if deemed unnecessary for describing the loadout or if it's not applicable.
 
+---
+
+## Loadout/Logistics/AI/Garage Header
+The loadout header contains the author, compatable Cluster Commmunity modpack version, a descriptioin and a link to the CMF3 example file for the type of file.
+### Loadout Header
+```sqf
+/*
+ * Made for Arma 3 Virtual MILSIM
+ *
+ * Author: [Author]
+ * CC Modpack Version: [Modpack Version]
+ * [Description]
+ *
+ * https://github.com/clustermod/CMF3/blob/dev/framework/rsc/loadouts/!arsenal_template.sqf
+ */
+```
+### Logistics Header
+```sqf
+/*
+ * Made for Arma 3 Virtual MILSIM
+ *
+ * Author: [Author]
+ * CC Modpack Version: [Modpack Version]
+ * [Description]
+ *
+ * https://github.com/clustermod/CMF3/blob/dev/framework/rsc/loadouts/!logistics_template.sqf
+ */
+```
+### AI Header
+```sqf
+/*
+ * Made for Arma 3 Virtual MILSIM
+ *
+ * Author: [Author]
+ * CC Modpack Version: [Modpack Version]
+ * [Description]
+ *
+ * https://github.com/clustermod/CMF3/blob/dev/framework/rsc/loadouts/!ai_arsenal_template.sqf
+ */
+```
+### AI Header
+```sqf
+/*
+ * Made for Arma 3 Virtual MILSIM
+ *
+ * Author: [Author]
+ * CC Modpack Version: [Modpack Version]
+ * [Description]
+ *
+ * https://github.com/clustermod/CMF3/blob/dev/framework/rsc/loadouts/!garage_template.sqf
+ */
+```
+---
+
 ## File Structure
 This structure is to be followed by any pull request submitted to this repository. Any pull request not following this standard will not be merged.
 ```
@@ -49,7 +103,6 @@ loadouts
 │       └── README.md (overview of loadouts, and relevant garage, logistics or ai templates)
 └── README.md (for documentation of this directory)
 ```
-
 The README in the `loadouts` directory is mainly for creating a route selection for users. So they can navigate through the repository using links in the readme files. Additionally this can be used for documentation of the directory structure or file structure.
 
 The README inside the `sub-directories` of the `Country` directories serve to list each of the files, information about the files, relevant or associated templates (garage, logistics or AI) and a direct download link of the files. This works into the navigation system described above making it easier for the standard user to more easily find what they are searching for.
@@ -120,7 +173,7 @@ Logistical crates for 2005 U.S. Delta Forces (CAG)
 ---
 ```
 
-
+--- 
 ## Role Variables
 These are the standard role variables that should be used when contributing to this repository. This is not a standard for CMF3, only for this repository.
 
@@ -148,7 +201,7 @@ These are the standard role variables that should be used when contributing to t
 
 ***
 
-### Defining ACE roles inside loadouts
+### Defining ACE Roles
 ACE roles and their different skill levels can be set for individual roles inside the loadout files.
 ```sqf
 /* Sets Engineer, 0 = Untrained only repairs wheels based on settings, 1 = Engineer, 2 = Advanced Engineer allowing a higher level of repairs */
